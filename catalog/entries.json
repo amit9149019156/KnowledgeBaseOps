@@ -1,0 +1,606 @@
+{
+  "collection": "knowledge-base-catalog",
+  "count": 60,
+  "entries": [
+    {
+      "id": "new-hire-it-setup",
+      "title": "New Hire IT Setup Guide",
+      "type": "guide",
+      "owner": "amara",
+      "quality_score": 85,
+      "broken_links": 0,
+      "days_since_review": 180,
+      "summary": "Step-by-step workstation and account provisioning for new employees."
+    },
+    {
+      "id": "kb-onboarding-checklist",
+      "title": "Knowledge Base Onboarding Checklist",
+      "type": "guide",
+      "owner": "btanaka",
+      "quality_score": 92,
+      "broken_links": 0,
+      "days_since_review": 30,
+      "summary": "Checklist new writers follow before publishing their first article."
+    },
+    {
+      "id": "vpn-access-runbook",
+      "title": "VPN Access Runbook",
+      "type": "runbook",
+      "owner": "cduarte",
+      "quality_score": 88,
+      "broken_links": 0,
+      "days_since_review": 45,
+      "summary": "How to request, configure and revoke remote VPN access."
+    },
+    {
+      "id": "incident-severity-matrix",
+      "title": "Incident Severity Matrix",
+      "type": "reference",
+      "owner": "dkovac",
+      "quality_score": 90,
+      "broken_links": 0,
+      "days_since_review": 90,
+      "summary": "Defines severity levels and the escalation expected for each."
+    },
+    {
+      "id": "expense-reimbursement-faq",
+      "title": "Expense Reimbursement FAQ",
+      "type": "faq",
+      "owner": "elinh",
+      "quality_score": 86,
+      "broken_links": 0,
+      "days_since_review": 60,
+      "summary": "Common questions about submitting and approving expense claims."
+    },
+    {
+      "id": "data-retention-policy",
+      "title": "Data Retention Policy",
+      "type": "reference",
+      "owner": "fmoreau",
+      "quality_score": 95,
+      "broken_links": 0,
+      "days_since_review": 150,
+      "summary": "Retention windows for each class of stored business data."
+    },
+    {
+      "id": "release-notes-template",
+      "title": "Release Notes Template",
+      "type": "guide",
+      "owner": "gsingh",
+      "quality_score": 87,
+      "broken_links": 0,
+      "days_since_review": 20,
+      "summary": "The agreed structure for customer-facing release notes."
+    },
+    {
+      "id": "oncall-escalation-runbook",
+      "title": "On-call Escalation Runbook",
+      "type": "runbook",
+      "owner": "hpark",
+      "quality_score": 91,
+      "broken_links": 0,
+      "days_since_review": 75,
+      "summary": "Primary and secondary escalation paths for on-call engineers."
+    },
+    {
+      "id": "password-reset-guide",
+      "title": "Password Reset Guide",
+      "type": "guide",
+      "owner": "amara",
+      "quality_score": 89,
+      "broken_links": 0,
+      "days_since_review": 100,
+      "summary": "Self-service and assisted password reset procedures."
+    },
+    {
+      "id": "api-versioning-standard",
+      "title": "API Versioning Standard",
+      "type": "reference",
+      "owner": "btanaka",
+      "quality_score": 93,
+      "broken_links": 0,
+      "days_since_review": 120,
+      "summary": "Rules for introducing and retiring public API versions."
+    },
+    {
+      "id": "kb-style-guide",
+      "title": "Knowledge Base Style Guide",
+      "type": "guide",
+      "owner": "cduarte",
+      "quality_score": 90,
+      "broken_links": 0,
+      "days_since_review": 10,
+      "summary": "Voice, tone and formatting conventions for all articles."
+    },
+    {
+      "id": "customer-refund-policy",
+      "title": "Customer Refund Policy",
+      "type": "reference",
+      "owner": "dkovac",
+      "quality_score": 88,
+      "broken_links": 0,
+      "days_since_review": 60,
+      "summary": "When refunds are allowed and who can approve them."
+    },
+    {
+      "id": "backup-restore-runbook",
+      "title": "Backup Restore Runbook",
+      "type": "runbook",
+      "owner": "elinh",
+      "quality_score": 86,
+      "broken_links": 0,
+      "days_since_review": 140,
+      "summary": "Restore drills and the steps for a production restore."
+    },
+    {
+      "id": "access-review-faq",
+      "title": "Access Review FAQ",
+      "type": "faq",
+      "owner": "fmoreau",
+      "quality_score": 94,
+      "broken_links": 0,
+      "days_since_review": 30,
+      "summary": "Answers to frequent questions during quarterly access reviews."
+    },
+    {
+      "id": "security-incident-playbook",
+      "title": "Security Incident Playbook",
+      "type": "runbook",
+      "owner": "gsingh",
+      "quality_score": 92,
+      "broken_links": 0,
+      "days_since_review": 150,
+      "summary": "First-response steps for a suspected security incident."
+    },
+    {
+      "id": "vendor-risk-checklist",
+      "title": "Vendor Risk Checklist",
+      "type": "reference",
+      "owner": "hpark",
+      "quality_score": 87,
+      "broken_links": 0,
+      "days_since_review": 90,
+      "summary": "Due diligence checks before onboarding a new vendor."
+    },
+    {
+      "id": "travel-booking-faq",
+      "title": "Travel Booking FAQ",
+      "type": "faq",
+      "owner": "amara",
+      "quality_score": 89,
+      "broken_links": 0,
+      "days_since_review": 45,
+      "summary": "Frequently asked questions about booking business travel."
+    },
+    {
+      "id": "monitoring-alert-catalog",
+      "title": "Monitoring Alert Catalog",
+      "type": "reference",
+      "owner": "btanaka",
+      "quality_score": 90,
+      "broken_links": 0,
+      "days_since_review": 160,
+      "summary": "Canonical list of production alerts and their owners."
+    },
+    {
+      "id": "analytics-dashboard-guide",
+      "title": "Analytics Dashboard Guide",
+      "type": "guide",
+      "owner": "cduarte",
+      "quality_score": 93,
+      "broken_links": 0,
+      "days_since_review": 60,
+      "summary": "How to build and publish a shared analytics dashboard."
+    },
+    {
+      "id": "threat-intel-feed",
+      "title": "Threat Intelligence Feed Reference",
+      "type": "reference",
+      "owner": "dkovac",
+      "quality_score": 85,
+      "broken_links": 0,
+      "days_since_review": 179,
+      "summary": "Upstream feeds consumed by the detection platform."
+    },
+    {
+      "id": "glossary-maintenance",
+      "title": "Glossary Maintenance Guide",
+      "type": "guide",
+      "owner": "elinh",
+      "quality_score": 70,
+      "broken_links": 0,
+      "days_since_review": 50,
+      "summary": "How to keep the shared glossary accurate and current."
+    },
+    {
+      "id": "secrets-management-faq",
+      "title": "Secrets Management FAQ",
+      "type": "faq",
+      "owner": "fmoreau",
+      "quality_score": 70,
+      "broken_links": 0,
+      "days_since_review": 20,
+      "summary": "Common questions about the internal secrets store."
+    },
+    {
+      "id": "incident-comms-template",
+      "title": "Incident Comms Template",
+      "type": "guide",
+      "owner": "gsingh",
+      "quality_score": 82,
+      "broken_links": 0,
+      "days_since_review": 60,
+      "summary": "Templates for internal and external incident updates."
+    },
+    {
+      "id": "database-tuning-guide",
+      "title": "Database Tuning Guide",
+      "type": "guide",
+      "owner": "hpark",
+      "quality_score": 84,
+      "broken_links": 0,
+      "days_since_review": 120,
+      "summary": "Indexing and query tuning guidance for the main database."
+    },
+    {
+      "id": "threat-model-template",
+      "title": "Threat Model Template",
+      "type": "reference",
+      "owner": "amara",
+      "quality_score": 80,
+      "broken_links": 0,
+      "days_since_review": 30,
+      "summary": "Worksheet used during design threat modelling sessions."
+    },
+    {
+      "id": "sprint-planning-faq",
+      "title": "Sprint Planning FAQ",
+      "type": "faq",
+      "owner": "btanaka",
+      "quality_score": 83,
+      "broken_links": 0,
+      "days_since_review": 50,
+      "summary": "Questions about sprint cadence and planning rituals."
+    },
+    {
+      "id": "cost-optimization-guide",
+      "title": "Cost Optimization Guide",
+      "type": "guide",
+      "owner": "cduarte",
+      "quality_score": 81,
+      "broken_links": 1,
+      "days_since_review": 90,
+      "summary": "Ways to reduce cloud spend without hurting reliability."
+    },
+    {
+      "id": "service-catalog-reference",
+      "title": "Service Catalog Reference",
+      "type": "reference",
+      "owner": "dkovac",
+      "quality_score": 82,
+      "broken_links": 0,
+      "days_since_review": 300,
+      "summary": "Inventory of internal services and their owning teams."
+    },
+    {
+      "id": "access-request-faq",
+      "title": "Access Request FAQ",
+      "type": "faq",
+      "owner": "elinh",
+      "quality_score": 84,
+      "broken_links": 0,
+      "days_since_review": 20,
+      "summary": "How to request and approve access to internal systems."
+    },
+    {
+      "id": "logging-standard",
+      "title": "Logging Standard",
+      "type": "reference",
+      "owner": "fmoreau",
+      "quality_score": 83,
+      "broken_links": 1,
+      "days_since_review": 150,
+      "summary": "Required log fields, levels and retention per service."
+    },
+    {
+      "id": "onboarding-video-guide",
+      "title": "Onboarding Video Guide",
+      "type": "guide",
+      "owner": "gsingh",
+      "quality_score": 80,
+      "broken_links": 0,
+      "days_since_review": 365,
+      "summary": "Recording and publishing standards for onboarding videos."
+    },
+    {
+      "id": "procurement-faq",
+      "title": "Procurement FAQ",
+      "type": "faq",
+      "owner": "hpark",
+      "quality_score": 82,
+      "broken_links": 0,
+      "days_since_review": 90,
+      "summary": "Frequently asked questions about purchasing hardware."
+    },
+    {
+      "id": "api-gateway-runbook",
+      "title": "API Gateway Runbook",
+      "type": "runbook",
+      "owner": "amara",
+      "quality_score": 84,
+      "broken_links": 0,
+      "days_since_review": 100,
+      "summary": "Operating procedures for the shared API gateway."
+    },
+    {
+      "id": "password-policy-faq",
+      "title": "Password Policy FAQ",
+      "type": "faq",
+      "owner": "btanaka",
+      "quality_score": 90,
+      "broken_links": 0,
+      "days_since_review": 40,
+      "summary": "Questions about password length, rotation and reuse rules."
+    },
+    {
+      "id": "mfa-enrollment-faq",
+      "title": "MFA Enrollment FAQ",
+      "type": "faq",
+      "owner": "cduarte",
+      "quality_score": 87,
+      "broken_links": 0,
+      "days_since_review": 70,
+      "summary": "How to enroll and recover multi-factor authentication devices."
+    },
+    {
+      "id": "remote-work-faq",
+      "title": "Remote Work FAQ",
+      "type": "faq",
+      "owner": "dkovac",
+      "quality_score": 88,
+      "broken_links": 0,
+      "days_since_review": 100,
+      "summary": "Frequently asked questions about the remote work policy."
+    },
+    {
+      "id": "data-classification-faq",
+      "title": "Data Classification FAQ",
+      "type": "faq",
+      "owner": "elinh",
+      "quality_score": 92,
+      "broken_links": 0,
+      "days_since_review": 20,
+      "summary": "How to label documents by their data classification."
+    },
+    {
+      "id": "network-segmentation-guide",
+      "title": "Network Segmentation Guide",
+      "type": "guide",
+      "owner": "fmoreau",
+      "quality_score": 88,
+      "broken_links": 1,
+      "days_since_review": 60,
+      "summary": "Design rules for separating production and office networks."
+    },
+    {
+      "id": "container-scan-runbook",
+      "title": "Container Scan Runbook",
+      "type": "runbook",
+      "owner": "gsingh",
+      "quality_score": 91,
+      "broken_links": 2,
+      "days_since_review": 50,
+      "summary": "Running and triaging container image vulnerability scans."
+    },
+    {
+      "id": "secrets-rotation-runbook",
+      "title": "Secrets Rotation Runbook",
+      "type": "runbook",
+      "owner": "hpark",
+      "quality_score": 86,
+      "broken_links": 1,
+      "days_since_review": 120,
+      "summary": "Scheduled rotation of service credentials and keys."
+    },
+    {
+      "id": "patch-management-reference",
+      "title": "Patch Management Reference",
+      "type": "reference",
+      "owner": "amara",
+      "quality_score": 89,
+      "broken_links": 1,
+      "days_since_review": 30,
+      "summary": "Patch windows and exception handling for servers."
+    },
+    {
+      "id": "certificate-renewal-runbook",
+      "title": "Certificate Renewal Runbook",
+      "type": "runbook",
+      "owner": "btanaka",
+      "quality_score": 90,
+      "broken_links": 2,
+      "days_since_review": 90,
+      "summary": "Renewing TLS certificates before they expire."
+    },
+    {
+      "id": "legacy-migration-guide",
+      "title": "Legacy System Migration Guide",
+      "type": "guide",
+      "owner": "cduarte",
+      "quality_score": 87,
+      "broken_links": 0,
+      "days_since_review": 240,
+      "summary": "Moving remaining workloads off the legacy platform."
+    },
+    {
+      "id": "incident-postmortem-template",
+      "title": "Incident Postmortem Template",
+      "type": "reference",
+      "owner": "dkovac",
+      "quality_score": 88,
+      "broken_links": 0,
+      "days_since_review": 300,
+      "summary": "Structure and tone for blameless postmortems."
+    },
+    {
+      "id": "kpi-reporting-guide",
+      "title": "KPI Reporting Guide",
+      "type": "guide",
+      "owner": "elinh",
+      "quality_score": 85,
+      "broken_links": 0,
+      "days_since_review": 181,
+      "summary": "How monthly KPI reports are assembled and reviewed."
+    },
+    {
+      "id": "capacity-planning-reference",
+      "title": "Capacity Planning Reference",
+      "type": "reference",
+      "owner": "fmoreau",
+      "quality_score": 90,
+      "broken_links": 0,
+      "days_since_review": 400,
+      "summary": "Forecasting compute and storage capacity needs."
+    },
+    {
+      "id": "dr-test-runbook",
+      "title": "Disaster Recovery Test Runbook",
+      "type": "runbook",
+      "owner": "gsingh",
+      "quality_score": 86,
+      "broken_links": 0,
+      "days_since_review": 365,
+      "summary": "Running and recording the annual DR test."
+    },
+    {
+      "id": "ticket-triage-guide",
+      "title": "Ticket Triage Guide",
+      "type": "guide",
+      "owner": "hpark",
+      "quality_score": 75,
+      "broken_links": 0,
+      "days_since_review": 90,
+      "summary": "How to prioritise and route incoming support tickets."
+    },
+    {
+      "id": "meeting-notes-template",
+      "title": "Meeting Notes Template",
+      "type": "guide",
+      "owner": "amara",
+      "quality_score": 72,
+      "broken_links": 1,
+      "days_since_review": 200,
+      "summary": "Template and filing rules for recurring meeting notes."
+    },
+    {
+      "id": "vendor-onboarding-faq",
+      "title": "Vendor Onboarding FAQ",
+      "type": "faq",
+      "owner": "btanaka",
+      "quality_score": 78,
+      "broken_links": 0,
+      "days_since_review": 60,
+      "summary": "Questions about the vendor onboarding workflow."
+    },
+    {
+      "id": "environment-matrix",
+      "title": "Environment Matrix",
+      "type": "reference",
+      "owner": "cduarte",
+      "quality_score": 74,
+      "broken_links": 2,
+      "days_since_review": 300,
+      "summary": "Map of dev, staging and production environments."
+    },
+    {
+      "id": "escalation-contacts",
+      "title": "Escalation Contacts",
+      "type": "guide",
+      "owner": "dkovac",
+      "quality_score": 76,
+      "broken_links": 0,
+      "days_since_review": 120,
+      "summary": "Who to contact for each class of production issue."
+    },
+    {
+      "id": "draft-ai-usage-policy",
+      "title": "Draft AI Usage Policy",
+      "type": "reference",
+      "owner": "elinh",
+      "quality_score": 68,
+      "broken_links": 0,
+      "days_since_review": 400,
+      "summary": "Unfinished draft covering acceptable AI tool usage."
+    },
+    {
+      "id": "obsolete-terminology-list",
+      "title": "Obsolete Terminology List",
+      "type": "reference",
+      "owner": "fmoreau",
+      "quality_score": 55,
+      "broken_links": 0,
+      "days_since_review": 800,
+      "summary": "Old product names kept only for historical reference."
+    },
+    {
+      "id": "unused-tool-inventory",
+      "title": "Unused Tool Inventory",
+      "type": "reference",
+      "owner": "gsingh",
+      "quality_score": 63,
+      "broken_links": 1,
+      "days_since_review": 500,
+      "summary": "Inventory of tools that are no longer provisioned."
+    },
+    {
+      "id": "abandoned-project-faq",
+      "title": "Abandoned Project FAQ",
+      "type": "faq",
+      "owner": "hpark",
+      "quality_score": 69,
+      "broken_links": 0,
+      "days_since_review": 30,
+      "summary": "Questions about projects that were cancelled."
+    },
+    {
+      "id": "old-vpn-setup",
+      "title": "Legacy VPN Setup",
+      "type": "guide",
+      "owner": "amara",
+      "quality_score": 45,
+      "broken_links": 3,
+      "days_since_review": 900,
+      "summary": "Configuration for the retired VPN concentrator."
+    },
+    {
+      "id": "retired-hardware-guide",
+      "title": "Retired Hardware Guide",
+      "type": "guide",
+      "owner": "btanaka",
+      "quality_score": 66,
+      "broken_links": 2,
+      "days_since_review": 720,
+      "summary": "Handling of decommissioned laptops and servers."
+    },
+    {
+      "id": "decommission-checklist",
+      "title": "Service Decommission Checklist",
+      "type": "reference",
+      "owner": "cduarte",
+      "quality_score": 62,
+      "broken_links": 0,
+      "days_since_review": 250,
+      "summary": "Checklist for safely retiring an internal service."
+    },
+    {
+      "id": "vendor-security-review",
+      "title": "Vendor Security Review Guide",
+      "type": "guide",
+      "owner": "dkovac",
+      "quality_score": 91,
+      "broken_links": 0,
+      "days_since_review": 80,
+      "summary": "Security review steps required before a vendor is approved."
+    }
+  ]
+}
