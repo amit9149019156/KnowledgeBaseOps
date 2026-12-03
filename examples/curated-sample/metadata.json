@@ -1,0 +1,7 @@
+{
+  "id": "example-entry",
+  "title": "Example Entry Title",
+  "owner": "example-owner",
+  "review_status": "Ready",
+  "quality_score": 91
+}
